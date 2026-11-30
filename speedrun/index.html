@@ -10,7 +10,7 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-7ZV7LSVQRZ');
 </script>
-<title>What Moved the Loss - Cyrus Ghane</title>
+<title>Masking vs. copying for nanoGPT speedups - Cyrus Ghane</title>
 <meta name="description" content="Three changes to the modded-nanoGPT speedrun, measured: masking made the model worse, copying made it better.">
 <!-- unlisted: not linked from any page, and search engines are asked to skip it. Remove this line if it is ever listed. -->
 <meta name="robots" content="noindex">
@@ -398,7 +398,7 @@ svg.only-out .ser.in { opacity: 0.16; }
   <figure class="fig fig2" aria-labelledby="fig2-title">
     <header>
       <p class="eyebrow">One run, 10.5M validation tokens</p>
-      <h2 class="title" id="fig2-title">The model already copies what it can see. Past 2,560 tokens, it stops.</h2>
+      <h2 class="title" id="fig2-title">The model already copies what it can see.</h2>
       <p class="deck">The longer a repeated passage, the easier the next token, and the model learns that by itself. But only while the earlier copy sits inside its 2,560-token attention window (in view). Past that (out of view) it gets no help, which is the gap my copy rule fills.</p>
     </header>
 
