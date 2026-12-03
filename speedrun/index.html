@@ -338,7 +338,7 @@ svg.only-out .ser.in { opacity: 0.16; }
     <header>
       <p class="eyebrow">modded-nanoGPT speedrun · 17 training runs on H100s · September 2026</p>
       <h1 id="fig-title">Masking made the model worse. Copying made it better.</h1>
-      <p class="deck">I tested three changes to the modded-nanoGPT speedrun (train a GPT-2-size model to 3.28 validation loss, as fast as possible), each against the unchanged record. The diffusion-style idea I started with cost ~113 training steps.</p>
+      <p class="deck">I tested three changes to the modded-nanoGPT speedrun (train a GPT-2-size model to 3.28 validation loss, as fast as possible), each against the unchanged record. The diffusion-style idea I started with cost ~112 training steps.</p>
     </header>
 
     <div class="toolbar">
@@ -703,11 +703,11 @@ svg.only-out .ser.in { opacity: 0.16; }
         var ax = Math.max.apply(null, xs) + R + 10;
         if (x(-NOISE) - ax >= 100) {
           val(ax, cy - 10, '', '14.8', 'worse');
-          say(ax, cy + 21, 't-note', '~113 steps lost');
+          say(ax, cy + 21, 't-note', '~112 steps lost');
         } else {
           var bx = Math.max(L + 2, Math.min(Math.min.apply(null, xs) - R, x(-NOISE) - 100));
           val(bx, cy + 35, '', '14.8', 'worse');
-          say(bx, cy + 52, 't-note', '~113 steps lost');
+          say(bx, cy + 52, 't-note', '~112 steps lost');
         }
       } else if (row.id === 'copy') {
         var cx2 = Math.max.apply(null, xs) + R + 12;
